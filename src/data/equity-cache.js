@@ -2,4 +2,4 @@
 // Baked from ll_equity_cache so the client ships them with zero runtime fetch, like
 // JAM_EQ. Consulted by boardEquity() only when EQUITY_CACHE_LIVE is true.
 // Regenerate after the aggregator confirms new rows: npm run bake:equity
-export const EQUITY_CACHE = {"b1|lag|flop|bwy|6":0.3125,"b1|maniac|flop|wet|3":0.6986,"b1|nit|flop|low|7":0.0993,"b1|nit|flop|wet|5":0.0559,"b1|nit|turn|wet|5":0.0357,"b1|station|flop|paired|7":0.1085,"b1|station|flop|wet|2":0.3204,"b1|station|flop|wet|3":0.2731,"b1|station|flop|wet|7":0.1615,"b1|station|turn|paired|8":0.0568,"b1|station|turn|wet|5":0.2282};
+export const EQUITY_CACHE = {"b1|lag|flop|bwy|6":0.312,"b1|maniac|flop|wet|3":0.7015,"b1|nit|flop|low|7":0.1002,"b1|nit|flop|wet|5":0.0559,"b1|nit|turn|wet|5":0.035,"b1|station|flop|paired|7":0.11,"b1|station|flop|wet|2":0.3188,"b1|station|flop|wet|3":0.2707,"b1|station|flop|wet|7":0.1624,"b1|station|turn|paired|8":0.0566,"b1|station|turn|wet|5":0.2268};
